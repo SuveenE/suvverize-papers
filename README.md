@@ -6,6 +6,10 @@ An [Agent Skill](https://agentskills.io/) built for Suveen's Robot Learning Note
 
 [Read the skill](SKILL.md) · [Install](#install) · [Use it](#use-it) · [Website workflow](references/robot-learning-site.md)
 
+[![Example RL Token research note showing the method summary, model dimensions, and an original paper figure](assets/rlt-note.png)](assets/rlt-note.png)
+
+*An example from Suveen's Robot Learning Notes. [Screenshot source](https://github.com/SuveenE/speeches/blob/12a3f52caebc0ba8af6561f1612d83c363e3f0ba/GrokBot/media/rlt-note.png).*
+
 ## What you get
 
 A note that answers the questions you need to understand a paper:
@@ -96,6 +100,8 @@ suvverize-papers/
 ├── SKILL.md                        Core research and writing instructions
 ├── agents/
 │   └── openai.yaml                 Codex display metadata
+├── assets/
+│   └── rlt-note.png                README example screenshot
 └── references/
     └── robot-learning-site.md     Optional website implementation workflow
 ```
