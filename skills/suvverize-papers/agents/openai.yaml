@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suvverize Papers"
+  short_description: "Create source-checked visual research paper notes"
+  default_prompt: "Use $suvverize-papers to turn this paper into visual Robot Learning Notes with original figures and verified results."
